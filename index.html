@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIRZA ABHILASH | B.Tech CSE Student</title>
+  <meta name="description" content="Portfolio of Mirza Abhilash, a First Semester (S1) B.Tech Computer Science and Engineering student. Learning Today. Coding Tomorrow. Innovating Forever." />
+  <meta name="keywords" content="Mirza Abhilash, B.Tech CSE, Computer Science Student, Portfolio, C, C++, HTML, CSS" />
+  <meta name="author" content="Mirza Abhilash" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Custom Loading Screen -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">MA<span>.</span></div>
+      <div class="preloader-bar"><div class="preloader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo">
+        MIRZA ABHILASH<span class="accent-dot">.</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#goals" class="nav-link">Goals</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Connect</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO / HOME SECTION -->
+    <section id="home" class="hero section">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <span class="floating-symbol sym-1">{ }</span>
+        <span class="floating-symbol sym-2">&lt;/&gt;</span>
+        <span class="floating-symbol sym-3">#include</span>
+        <span class="floating-symbol sym-4">C++</span>
+        <span class="floating-symbol sym-5">;</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge-pill">
+            <span class="badge-dot"></span>
+            B.Tech CSE | Semester 1
+          </div>
+
+          <h1 class="hero-title">HEY, I'M MIRZA ABHILASH.</h1>
+
+          <p class="hero-subtitle" aria-label="B.Tech CSE Student | Aspiring Developer | Tech Enthusiast">
+            <span id="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            I'm a first-year Computer Science and Engineering student passionate about technology, programming, and exploring the endless possibilities of computer science. I'm currently building my foundation in programming and web development, one project at a time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#journey" class="btn btn-primary">
+              Explore My Journey
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">View My Projects</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile (Placeholder)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile (Placeholder)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://instagram.com/your-username" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram Profile (Placeholder)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="mailto:mirza.abhilash@example.com" class="social-icon" aria-label="Send Email (Placeholder)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-frame-accent" aria-hidden="true"></div>
+            <div class="profile-placeholder">
+              <!-- Replace this SVG with <img src="assets/images/profile.jpg" alt="Mirza Abhilash" /> when ready -->
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile photo placeholder for Mirza Abhilash">
+                <rect width="200" height="200" rx="24" fill="#F5F5F5"/>
+                <circle cx="100" cy="78" r="34" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+                <path d="M44 172C44 141.072 69.0721 116 100 116C130.928 116 156 141.072 156 172" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <span class="profile-caption">Profile Photo Placeholder</span>
+            </div>
+            <div class="profile-floating-tag">
+              <span class="mono">S1 CSE</span>
+              <span>Aspiring Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Introduction</span>
+          <h2 class="section-title">A LITTLE ABOUT ME</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am at the very beginning of my engineering journey as a <strong>First Semester (S1) B.Tech Computer Science and Engineering</strong> student. I chose CSE because I have always been curious about how software shapes the world around us—from simple tools that solve everyday problems to intelligent systems that push technology forward.
+            </p>
+            <p>
+              Right now, my focus is on building a rock-solid foundation. I enjoy writing code, breaking down logical problems, and seeing ideas come to life on the screen. Whether I'm practicing <strong>C and C++</strong> fundamentals or structuring clean web pages with <strong>HTML and CSS</strong>, I approach every topic with curiosity and a willingness to experiment.
+            </p>
+            <p>
+              My ambition is to grow into a skilled software developer who builds meaningful, reliable technological solutions—and I'm excited to learn, make mistakes, and improve every single day.
+            </p>
+
+            <blockquote class="about-quote">
+              "Every expert was once a beginner. I'm here to learn, experiment, and grow."
+            </blockquote>
+          </div>
+
+          <div class="about-card-wrap reveal">
+            <div class="academic-card">
+              <div class="academic-card-header">
+                <span class="mono">ACADEMIC PROFILE</span>
+                <span class="status-badge">Active</span>
+              </div>
+              <dl class="academic-list">
+                <div class="academic-item">
+                  <dt>Degree</dt>
+                  <dd>Bachelor of Technology (B.Tech)</dd>
+                </div>
+                <div class="academic-item">
+                  <dt>Department</dt>
+                  <dd>Computer Science and Engineering</dd>
+                </div>
+                <div class="academic-item">
+                  <dt>Semester</dt>
+                  <dd>First Semester (S1)</dd>
+                </div>
+                <div class="academic-item">
+                  <dt>Current Focus</dt>
+                  <dd>Programming Fundamentals &amp; Web Development</dd>
+                </div>
+                <div class="academic-item">
+                  <dt>Interests</dt>
+                  <dd>Programming, Web Dev, Problem Solving, AI &amp; Innovation</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 class="section-title">TECH STACK &amp; SKILLS</h2>
+          <p class="section-subtitle">Foundational technologies I am currently learning and practicing.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- C Programming -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">
+                <span class="mono">C</span>
+              </div>
+              <span class="skill-level level-learning">Learning</span>
+            </div>
+            <h3>C Programming</h3>
+            <p>Learning programming fundamentals, control flow, functions, and logical thinking.</p>
+            <div class="skill-meter" aria-label="Skill stage: Learning">
+              <div class="skill-meter-bar" style="--level: 45%"></div>
+            </div>
+          </article>
+
+          <!-- C++ -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">
+                <span class="mono">C++</span>
+              </div>
+              <span class="skill-level level-exploring">Exploring</span>
+            </div>
+            <h3>C++</h3>
+            <p>Exploring object-oriented programming concepts and structured problem-solving.</p>
+            <div class="skill-meter" aria-label="Skill stage: Exploring">
+              <div class="skill-meter-bar" style="--level: 35%"></div>
+            </div>
+          </article>
+
+          <!-- HTML5 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">
+                <span class="mono">&lt;/&gt;</span>
+              </div>
+              <span class="skill-level level-learning">Learning</span>
+            </div>
+            <h3>HTML5</h3>
+            <p>Learning to structure semantic, accessible, and clean web pages.</p>
+            <div class="skill-meter" aria-label="Skill stage: Learning">
+              <div class="skill-meter-bar" style="--level: 55%"></div>
+            </div>
+          </article>
+
+          <!-- CSS3 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">
+                <span class="mono">#</span>
+              </div>
+              <span class="skill-level level-beginner">Beginner</span>
+            </div>
+            <h3>CSS3</h3>
+            <p>Creating attractive, minimal, and responsive website designs with modern layouts.</p>
+            <div class="skill-meter" aria-label="Skill stage: Beginner">
+              <div class="skill-meter-bar" style="--level: 40%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="projects section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Portfolio</span>
+          <h2 class="section-title">MY CREATIVE WORK</h2>
+          <p class="section-subtitle">
+            Beginner-level project ideas and placeholders—ready to be updated as I build and ship real projects.
+          </p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn" data-filter="cpp" role="tab" aria-selected="false">C / C++</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">01 // WEB</span>
+                <p>Screenshot Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder / Idea</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A minimal, responsive personal portfolio built to document my B.Tech CSE learning journey.</p>
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+                <a href="#home" class="project-link">Live Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="cpp">
+            <div class="project-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">02 // C / C++</span>
+                <p>Screenshot Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder / Idea</span>
+            </div>
+            <div class="project-body">
+              <h3>Basic Calculator</h3>
+              <p>A console-based arithmetic calculator practicing functions, conditionals, and input validation.</p>
+              <div class="project-tags">
+                <span>C</span><span>C++</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="cpp">
+            <div class="project-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">03 // C++</span>
+                <p>Screenshot Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder / Idea</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Information System</h3>
+              <p>A beginner CLI project to store, display, and search student records using structures/classes.</p>
+              <div class="project-tags">
+                <span>C++</span><span>File Handling</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">04 // WEB</span>
+                <p>Screenshot Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder / Idea</span>
+            </div>
+            <div class="project-body">
+              <h3>Simple HTML/CSS Web Pages</h3>
+              <p>A collection of clean landing pages and UI layouts built while practicing Flexbox and CSS Grid.</p>
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+                <a href="#projects" class="project-link">Live Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" data-category="cpp">
+            <div class="project-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">05 // C / C++</span>
+                <p>Screenshot Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder / Idea</span>
+            </div>
+            <div class="project-body">
+              <h3>Beginner C/C++ Programming Projects</h3>
+              <p>Small logic-building programs including number guessing games, pattern generators, and unit converters.</p>
+              <div class="project-tags">
+                <span>C</span><span>C++</span><span>Logic</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ACADEMIC JOURNEY SECTION -->
+    <section id="journey" class="journey section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Timeline</span>
+          <h2 class="section-title">MY LEARNING JOURNEY</h2>
+          <p class="section-subtitle">Editable milestones tracking my growth from Semester 1 onwards.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Semester 1</span>
+              <h3>Started my B.Tech CSE journey</h3>
+              <p>Enrolled in Bachelor of Technology in Computer Science and Engineering, ready to build a strong technical foundation.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Foundation</span>
+              <h3>Exploring computer science fundamentals</h3>
+              <p>Understanding how computers work, problem-solving methodologies, and algorithmic thinking.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Core Language</span>
+              <h3>Learning C programming</h3>
+              <p>Writing my first programs in C—mastering variables, loops, arrays, functions, and logical reasoning.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Next Step</span>
+              <h3>Exploring C++</h3>
+              <p>Transitioning into C++ to understand object-oriented programming and cleaner problem-solving.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Web Basics</span>
+              <h3>Learning HTML and CSS</h3>
+              <p>Designing structured, responsive web pages and bringing visual ideas to life in the browser.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Hands-On</span>
+              <h3>Building my first practical projects</h3>
+              <p>Applying classroom concepts to small, real-world beginner projects and this personal portfolio.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Looking Ahead</span>
+              <h3>Future learning goals</h3>
+              <p>Diving into Data Structures &amp; Algorithms, Python, Artificial Intelligence, and collaborative hackathons.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="achievements section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Recognition</span>
+          <h2 class="section-title">MILESTONES &amp; ACHIEVEMENTS</h2>
+          <p class="section-subtitle">Editable placeholders for upcoming academic, coding, and extracurricular milestones.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <span class="placeholder-badge">Editable Placeholder</span>
+            <h3>Academic Accomplishments</h3>
+            <p>Space to highlight semester results, academic honors, and coursework milestones as I progress.</p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <span class="placeholder-badge">Editable Placeholder</span>
+            <h3>Coding Competition Participation</h3>
+            <p>Upcoming participation in college coding contests, online challenges, and problem-solving events.</p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <span class="placeholder-badge">Editable Placeholder</span>
+            <h3>Workshops &amp; Hackathons</h3>
+            <p>Hands-on technical workshops, developer bootcamps, and beginner hackathons I attend.</p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <span class="placeholder-badge">Editable Placeholder</span>
+            <h3>Technical Events &amp; Extracurriculars</h3>
+            <p>Tech club activities, seminars, and collaborative student community initiatives.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES SECTION -->
+    <section id="certificates" class="certificates section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Credentials</span>
+          <h2 class="section-title">CERTIFICATIONS &amp; LEARNING</h2>
+          <p class="section-subtitle">Click any certificate to preview. Add new credentials as you complete courses.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">CERTIFICATE</span>
+                <p>Image Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <div class="cert-body">
+              <h3>Introduction to C Programming</h3>
+              <p class="cert-org">Issuing Organization (Placeholder)</p>
+              <p class="cert-date">Date: Upcoming / 2026</p>
+              <button class="btn btn-outline view-cert-btn" data-cert-title="Introduction to C Programming" data-cert-org="Issuing Organization (Placeholder)" data-cert-date="Upcoming / 2026">
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">CERTIFICATE</span>
+                <p>Image Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <div class="cert-body">
+              <h3>Responsive Web Design Basics</h3>
+              <p class="cert-org">Issuing Organization (Placeholder)</p>
+              <p class="cert-date">Date: Upcoming / 2026</p>
+              <button class="btn btn-outline view-cert-btn" data-cert-title="Responsive Web Design Basics" data-cert-org="Issuing Organization (Placeholder)" data-cert-date="Upcoming / 2026">
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <div class="thumb-placeholder">
+                <span class="mono">CERTIFICATE</span>
+                <p>Image Placeholder</p>
+              </div>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <div class="cert-body">
+              <h3>C++ Fundamentals</h3>
+              <p class="cert-org">Issuing Organization (Placeholder)</p>
+              <p class="cert-date">Date: Upcoming / 2026</p>
+              <button class="btn btn-outline view-cert-btn" data-cert-title="C++ Fundamentals" data-cert-org="Issuing Organization (Placeholder)" data-cert-date="Upcoming / 2026">
+                View Certificate
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. GOALS SECTION -->
+    <section id="goals" class="goals section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Roadmap</span>
+          <h2 class="section-title">WHAT'S NEXT?</h2>
+          <p class="section-subtitle">Clear, focused goals guiding my growth as a computer science student.</p>
+        </div>
+
+        <div class="goals-grid">
+          <div class="goal-card reveal"><span class="goal-num mono">01</span><p>Strengthen programming fundamentals</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">02</span><p>Master C and C++</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">03</span><p>Learn Data Structures and Algorithms</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">04</span><p>Improve web development skills</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">05</span><p>Explore Python and Artificial Intelligence</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">06</span><p>Participate in hackathons and coding competitions</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">07</span><p>Build useful real-world projects</p></div>
+          <div class="goal-card reveal"><span class="goal-num mono">08</span><p>Become a successful software developer</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">08 / Get In Touch</span>
+          <h2 class="section-title">LET'S CONNECT!</h2>
+          <p class="section-subtitle">
+            Have an idea, opportunity, or just want to talk about technology? Feel free to connect with me!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Direct Links</h3>
+              <p class="contact-note">Update these placeholders with your active profiles.</p>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:mirza.abhilash@example.com">mirza.abhilash@example.com</a>
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+                </li>
+                <li>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-username</a>
+                </li>
+                <li>
+                  <span class="contact-label">Instagram</span>
+                  <a href="https://instagram.com/your-username" target="_blank" rel="noopener noreferrer">@your-username</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+              <span class="error-msg" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error-msg" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+              <span class="error-msg" id="subject-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <span class="error-msg" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-tagline">"Learning Today. Coding Tomorrow. Innovating Forever."</p>
+      <p class="footer-copy">&copy; <span id="year"></span> MIRZA ABHILASH. B.Tech CSE (Semester 1).</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Close certificate preview">&times;</button>
+      <div class="modal-cert-preview">
+        <span class="mono">CERTIFICATE PREVIEW</span>
+        <h3 id="modal-title">Certificate Title</h3>
+        <p id="modal-org">Issuing Organization</p>
+        <p id="modal-date" class="modal-date">Date</p>
+        <div class="modal-placeholder-box">
+          Replace with your actual certificate image in <code>assets/certificates/</code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
